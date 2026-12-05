@@ -8,6 +8,7 @@ I am assuming that you found this page by clicking "more" and "github" on one of
 
 ## Who we are
 We are very very great (irony) developers from czechia & slovakia, who do their "jobs" in their free time.
+We were founded somewhere around 31st July 2026
 
 ## What we do
 We make games/applications for everyone!
